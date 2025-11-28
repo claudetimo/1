@@ -1,0 +1,5 @@
+{
+  "name": "claudetimo",
+  "description": "专为大学生设计的类似 Discord/Kook 的交流平台，具有实时聊天、语音频道和集成 AI 学习助手的功能。",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,21 @@
+
+{
+  "short_name": "claudetimo",
+  "name": "claudetimo 校园社区",
+  "icons": [
+    {
+      "src": "https://picsum.photos/192/192?random=icon1",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://picsum.photos/512/512?random=icon2",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#111214",
+  "background_color": "#0b0c0f"
+}
